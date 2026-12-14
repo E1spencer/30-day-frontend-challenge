@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Showcase</title>
+</head>
+
+<body>
+
+    <h1>My Media Showcase</h1>
+
+    <p>Welcome to my media page. Here, I demonstrate how
+    images, audio and videos can be added to a webpage using HTML.</p>
+
+    <hr>
+
+    <!-- IMAGE SECTION -->
+    <section>
+        <h2>My Image</h2>
+
+        <figure>
+            <a href="images/akaza-demon-slayer.png" target="_blank"
+              rel="noopener noreferrer">
+                <img src="images/akaza-demon-slayer.png"
+                    alt="Akaza from Demon Slayer"
+                    width="400">
+            </a>
+
+            <figcaption>
+                A beautiful portrait of Akaza from Demon Slayer.
+            </figcaption>
+        </figure>
+    </section>
+
+    <hr>
+
+    <!-- AUDIO SECTION -->
+    <section>
+        <h2>Audio Player</h2>
+
+        <p>Listen to this audio recording:</p>
+
+        <audio controls>
+            <source src="media/man_-_loud_screams_meme_(mp3.pm).mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </section>
+
+    <hr>
+
+    <!-- VIDEO SECTION -->
+    <section>
+        <h2>Video Player</h2>
+
+        <p>Watch this video:</p>
+
+        <video controls width="400">
+            <source src="media/002 What is HTML.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </section>
+
+    <hr>
+
+    <!-- YOUTUBE SECTION -->
+    <section>
+        <h2>YouTube Video</h2>
+
+        <p>Watch this embedded YouTube video:</p>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube-nocookie.com/embed/Wb8Tq_HD4E8"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write;
+            encrypted-media; gyroscope; picture-in-picture;
+            web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Class Timetable</title>
+</head>
+
+<body>
+
+    <h1>My Class Timetable</h1>
+
+    <table border="1">
+
+        <caption>My Weekly Class Timetable</caption>
+
+        <!-- TABLE HEADER -->
+        <thead>
+            <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Monday</th>
+                <th scope="col">Tuesday</th>
+                <th scope="col">Wednesday</th>
+                <th scope="col">Thursday</th>
+                <th scope="col">Friday</th>
+            </tr>
+        </thead>
+
+        <!-- TABLE BODY -->
+        <tbody>
+
+            <tr>
+                <th scope="row">8:00 - 9:00</th>
+                <td>HTML</td>
+                <td rowspan="2">JavaScript</td>
+                <td>Mathematics</td>
+                <td>Computer Networks</td>
+                <td>English</td>
+            </tr>
+
+            <tr>
+                <th scope="row">9:00 - 10:00</th>
+                <td>CSS</td>
+                <td>Database</td>
+                <td>Programming</td>
+                <td>Physics</td>
+            </tr>
+
+            <!-- BREAK ROW -->
+            <tr>
+                <td colspan="6" align="center">
+                    <strong>BREAK TIME (10:00 - 10:30)</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <th scope="row">10:30 - 11:30</th>
+                <td>JavaScript</td>
+                <td>Computer Networks</td>
+                <td>HTML</td>
+                <td>Mathematics</td>
+                <td>Database</td>
+            </tr>
+
+            <tr>
+                <th scope="row">11:30 - 12:30</th>
+                <td>Programming</td>
+                <td>English</td>
+                <td>CSS</td>
+                <td>Physics</td>
+                <td>Web Design</td>
+            </tr>
+
+        </tbody>
+
+        <!-- TABLE FOOTER -->
+        <tfoot>
+            <tr>
+                <td colspan="6" align="center">
+                    <strong>Class: Computer Engineering | Level: 400</strong>
+                </td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+</body>
+
+</html>
