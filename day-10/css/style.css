@@ -1,0 +1,46 @@
+/* Element selector */
+
+body {
+  background-color: #f4f7fb;
+  font-family: Arial, sans-serif;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+
+/* Group selector */
+
+h1, h2, h3 {
+  color: #0b2a6b;
+}
+
+
+/* Class selector */
+
+.card {
+  background-color: white;
+}
+
+
+/* ID selector */
+
+#main-title {
+  text-transform: uppercase;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: bolder;
+}
+
+
+/* Descendant selector */
+
+nav a {
+  text-decoration: none;
+}
