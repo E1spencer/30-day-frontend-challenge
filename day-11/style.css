@@ -1,0 +1,29 @@
+body {
+  color: blue;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+
+  border: 2px solid black;
+}
+
+#title {
+  color: red !important;
+}
+
+h1 {
+  color: blue;
+}
+
+.heading {
+  color: green;
+}
+
+.box .p1{
+  color: purple;
+}
+
+.box .p2{
+  color: #243672cd;
+}
