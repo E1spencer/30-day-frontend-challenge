@@ -1,0 +1,154 @@
+/* GENERAL STYLING */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  padding: 30px;
+  text-align: center;
+  background-color: #0b2a6b;
+  color: white;
+}
+
+header h1 {
+  margin-top: 0;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  
+  padding: 15px;
+  background-color: #0b2a6b;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  min-height: 350px;
+  padding: 30px;
+  margin-bottom: 20px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.box {
+  width: 180px;
+  padding: 20px;
+  text-align: center;
+  background-color: #14b8a6;
+  color: white;
+}
+
+
+/* STATIC POSITIONING */
+
+.static-box {
+  position: static;
+}
+
+
+/* RELATIVE POSITIONING */
+
+.relative-box {
+  position: relative;
+  top: 20px;
+  left: 30px;
+  background-color: #7a263a;
+}
+
+
+/* ABSOLUTE POSITIONING */
+
+.card {
+  position: relative;
+  
+  width: 300px;
+  padding: 30px;
+  
+  background-color: #ede0d3;
+  border-radius: 10px;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  
+  padding: 5px 12px;
+  
+  background-color: #7a263a;
+  color: white;
+  
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+
+/* FIXED POSITIONING */
+
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 200;
+  
+  width: 45px;
+  height: 45px;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  background-color: #7a263a;
+  color: white;
+  
+  text-decoration: none;
+  font-size: 24px;
+  
+  border-radius: 50%;
+}
+
+
+/* FOOTER */
+
+footer {
+  padding: 30px;
+  text-align: center;
+  background-color: #0b2a6b;
+  color: white;
+}
