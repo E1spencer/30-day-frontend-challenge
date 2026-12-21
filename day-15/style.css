@@ -1,0 +1,199 @@
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #302A2A;
+    background-color: #F8F4EF;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding:0.9375rem 5%;
+    background-color: #7A263A;
+}
+
+.brand {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 1.5625rem;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 60vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 1.875rem;
+    text-align: center;
+
+    background-color: #EDE0D3;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: #7A263A;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 68.75rem;
+    margin: 0 auto;
+    padding: 1.875rem;
+}
+
+section {
+    margin-bottom: 3.125rem;
+}
+
+section h2 {
+    color: #7A263A;
+}
+
+
+/* FOUR-BOX FOR FLEXBOX PRACTICE */
+
+.practice-container {
+    display: flex;
+
+    justify-content: space-evenly;
+    align-items: stretch;
+
+    flex-direction: column;
+    flex-wrap: wrap;
+
+    gap: 1.25rem;
+
+    min-height: 12.5rem;
+    padding: 1.25rem;
+
+    background-color: white;
+    border-radius: 0.5rem;
+}
+
+.box {
+    padding: 1.5625rem;
+    color: white;
+    text-align: center;
+    border-radius: 0.5rem;
+}
+
+.box-one {
+    background-color: #7A263A;
+    height: 80px;
+}
+
+.box-two {
+    background-color: #A65D4E;
+    height: 120px;
+}
+
+.box-three {
+    background-color: #14B8A6;
+    height: 160px;
+}
+
+.box-four {
+    background-color: #0B2A6B;
+    height: 200px;
+}
+
+
+/* SERVICE CARDS */
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.service-card {
+    flex: 1 1 15.625rem; /* is in the order; flex-grow: 1; flex-shrink: 1; flex-basis:  15.625rem; */
+
+    padding: 1.5625rem;
+
+    background-color: white;
+    border: 0.0625rem solid #E5D8CE;
+    border-radius: 0.5rem;
+}
+
+.service-card h3 {
+    color: #7A263A;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 1.5625rem;
+    text-align: center;
+    background-color: #7A263A;
+    color: white;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .practice-container {
+        flex-wrap: wrap;
+    }
+
+}
